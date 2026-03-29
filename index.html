@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Little Bar - Bar deportivo en Delicias, Zaragoza. Cerveza fría, fútbol en directo, tapas y buen ambiente.">
+    <title>The Little Bar | Bar Deportivo Zaragoza</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .hero-bg { background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), url('https://picsum.photos/id/1015/2000/1200') center/cover no-repeat; }
+    </style>
+</head>
+<body class="bg-slate-950 text-white">
+
+<!-- NAVBAR -->
+<nav class="bg-black sticky top-0 z-50 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+        <div class="flex items-center gap-3">
+            <i class="fa-solid fa-beer-mug-empty text-3xl text-amber-400"></i>
+            <h1 class="text-2xl font-bold tracking-tight">The Little Bar</h1>
+        </div>
+        <div class="hidden md:flex gap-8 text-sm font-medium">
+            <a href="#menu" class="hover:text-amber-400 transition">Menú</a>
+            <a href="#eventos" class="hover:text-amber-400 transition">Eventos & Fútbol</a>
+            <a href="#sobre" class="hover:text-amber-400 transition">Sobre nosotros</a>
+            <a href="#contacto" class="hover:text-amber-400 transition">Contacto</a>
+        </div>
+        <div class="flex items-center gap-4">
+            <a href="https://instagram.com" target="_blank" class="flex items-center gap-2 hover:text-pink-500">
+                <i class="fa-brands fa-instagram text-2xl"></i>
+            </a>
+            <a href="https://wa.me/346XXXXXXXX" target="_blank" 
+               class="bg-green-500 hover:bg-green-600 px-5 py-2 rounded-full font-medium flex items-center gap-2">
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp
+            </a>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero-bg h-screen flex items-center">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+        <h2 class="text-5xl md:text-7xl font-bold mb-4">The Little Bar</h2>
+        <p class="text-2xl md:text-3xl text-amber-300 mb-8">Tu bar deportivo en Delicias • Zaragoza</p>
+        <p class="text-xl max-w-2xl mx-auto mb-10">Cerveza fría, fútbol en directo, tapas y el mejor ambiente deportivo</p>
+        
+        <div class="flex flex-wrap justify-center gap-4">
+            <a href="#menu" class="bg-amber-400 hover:bg-amber-500 text-black px-8 py-4 rounded-full font-bold text-lg flex items-center gap-2">
+                <i class="fa-solid fa-utensils"></i> Ver Menú
+            </a>
+            <a href="https://wa.me/346XXXXXXXX" target="_blank" 
+               class="border-2 border-white hover:bg-white hover:text-black px-8 py-4 rounded-full font-bold text-lg flex items-center gap-2">
+                <i class="fa-brands fa-whatsapp"></i> Reservar mesa
+            </a>
+        </div>
+
+        <div class="mt-12 flex justify-center gap-8 text-sm">
+            <div class="flex items-center gap-2"><i class="fa-solid fa-star text-amber-400"></i> 4,8 (72 reseñas)</div>
+            <div class="flex items-center gap-2"><i class="fa-solid fa-euro-sign"></i> 1-10 € por persona</div>
+            <div class="flex items-center gap-2"><i class="fa-solid fa-clock"></i> Abierto hasta 1:30</div>
+        </div>
+    </div>
+</section>
+
+<!-- VISTA GENERAL / SOBRE NOSOTROS -->
+<section id="sobre" class="py-20 bg-slate-900">
+    <div class="max-w-5xl mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-12">The Little Bar • Delicias, Zaragoza</h2>
+        <div class="grid md:grid-cols-2 gap-12">
+            <div>
+                <p class="text-lg leading-relaxed">
+                    Bienvenido al bar deportivo más acogedor de Delicias. 
+                    Aquí verás todos los partidos en pantallas grandes, disfrutas de cerveza tirada perfecta y tapas caseras mientras vives el deporte como en casa.
+                </p>
+                <div class="mt-8 grid grid-cols-3 gap-4 text-center">
+                    <div class="bg-slate-800 p-4 rounded-2xl"><i class="fa-solid fa-tv text-4xl text-amber-400 mb-2"></i><p class="font-medium">6 pantallas Full HD</p></div>
+                    <div class="bg-slate-800 p-4 rounded-2xl"><i class="fa-solid fa-beer-mug-empty text-4xl text-amber-400 mb-2"></i><p class="font-medium">Cerveza artesanal</p></div>
+                    <div class="bg-slate-800 p-4 rounded-2xl"><i class="fa-solid fa-utensils text-4xl text-amber-400 mb-2"></i><p class="font-medium">Tapas y burgers</p></div>
+                </div>
+            </div>
+            <div class="text-lg leading-relaxed">
+                <p>Comer allí • Para llevar • A domicilio</p>
+                <p class="mt-6">C. de la Milagrosa, 7, local 10<br>50009 Zaragoza (Delicias)</p>
+                <p class="mt-2">Abierto todos los días hasta la 1:30</p>
+                <p class="text-amber-400 mt-6">¡Ven a ver el partido con nosotros!</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MENÚ -->
+<section id="menu" class="py-20">
+    <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-12">Nuestro Menú</h2>
+        <div class="grid md:grid-cols-3 gap-10">
+            <!-- Categorías de ejemplo -->
+            <div class="bg-slate-900 rounded-3xl p-8">
+                <h3 class="text-2xl font-semibold mb-6 flex items-center gap-3"><i class="fa-solid fa-beer-mug-empty"></i> Cervezas</h3>
+                <ul class="space-y-4 text-lg">
+                    <li class="flex justify-between"><span>Cerveza tirada 0,5L</span><span class="font-medium">3,50€</span></li>
+                    <li class="flex justify-between"><span>Estrella Galicia</span><span class="font-medium">4,00€</span></li>
+                    <li class="flex justify-between"><span>Cerveza artesanal local</span><span class="font-medium">5,50€</span></li>
+                </ul>
+            </div>
+            <div class="bg-slate-900 rounded-3xl p-8">
+                <h3 class="text-2xl font-semibold mb-6 flex items-center gap-3"><i class="fa-solid fa-utensils"></i> Tapas y Pinchos</h3>
+                <ul class="space-y-4 text-lg">
+                    <li class="flex justify-between"><span>Patatas bravas</span><span class="font-medium">6,50€</span></li>
+                    <li class="flex justify-between"><span>Calamares a la romana</span><span class="font-medium">8,50€</span></li>
+                    <li class="flex justify-between"><span>Croquetas caseras (6 uds)</span><span class="font-medium">7,00€</span></li>
+                </ul>
+            </div>
+            <div class="bg-slate-900 rounded-3xl p-8">
+                <h3 class="text-2xl font-semibold mb-6 flex items-center gap-3"><i class="fa-solid fa-burger"></i> Hamburguesas y Más</h3>
+                <ul class="space-y-4 text-lg">
+                    <li class="flex justify-between"><span>The Little Burger</span><span class="font-medium">9,50€</span></li>
+                    <li class="flex justify-between"><span>Hamburguesa veggie</span><span class="font-medium">8,50€</span></li>
+                    <li class="flex justify-between"><span>Hot Dog premium</span><span class="font-medium">6,50€</span></li>
+                </ul>
+            </div>
+        </div>
+        <p class="text-center text-slate-400 mt-8">Menú completo disponible en la barra • Precios IVA incluido</p>
+    </div>
+</section>
+
+<!-- EVENTOS DEPORTIVOS -->
+<section id="eventos" class="py-20 bg-slate-900">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+        <h2 class="text-4xl font-bold mb-12">Eventos & Fútbol en Directo</h2>
+        <p class="text-xl mb-8">Todas las semanas retransmitimos LaLiga, Champions, NBA y más.</p>
+        <div class="bg-black rounded-3xl p-10 max-w-2xl mx-auto">
+            <p class="text-amber-400 text-2xl font-medium">Próximos partidos en pantalla grande:</p>
+            <div class="mt-6 space-y-4 text-left">
+                <div class="flex justify-between py-3 border-b border-slate-700"><span>Real Zaragoza vs. Levante</span><span class="text-sm text-slate-400">Sábado 20:00</span></div>
+                <div class="flex justify-between py-3 border-b border-slate-700"><span>Champions League</span><span class="text-sm text-slate-400">Martes y Miércoles</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- RESEÑAS -->
+<section class="py-20">
+    <div class="max-w-5xl mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-12">Lo que dicen nuestros clientes</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-slate-900 p-8 rounded-3xl">"¡El mejor ambiente para ver fútbol! Cerveza perfecta y servicio rápido."</div>
+            <div class="bg-slate-900 p-8 rounded-3xl">"Las bravas están de muerte y las pantallas se ven genial."</div>
+            <div class="bg-slate-900 p-8 rounded-3xl">"Repetimos cada fin de semana. 10/10"</div>
+        </div>
+        <div class="text-center mt-8 text-amber-400 font-medium">4,8 ★★★★☆ (72 opiniones en Google)</div>
+    </div>
+</section>
+
+<!-- CONTACTO + MAPA -->
+<section id="contacto" class="py-20 bg-slate-900">
+    <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-12">Ven a vernos</h2>
+        <div class="grid md:grid-cols-2 gap-12">
+            <div>
+                <p class="text-2xl font-medium mb-4">The Little Bar</p>
+                <p>C. de la Milagrosa, 7, local 10<br>50009 Zaragoza (Delicias)</p>
+                <p class="mt-6">Abierto todos los días hasta la 1:30</p>
+                <p class="mt-8 text-3xl font-bold text-amber-400">¡Te esperamos!</p>
+                
+                <div class="mt-10 flex gap-4">
+                    <a href="https://wa.me/346XXXXXXXX" class="flex-1 bg-green-500 py-4 rounded-2xl text-center font-medium">WhatsApp</a>
+                    <a href="tel:976XXXXXX" class="flex-1 bg-slate-800 py-4 rounded-2xl text-center font-medium">Llamar</a>
+                </div>
+            </div>
+            <div>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2977.123456789!2d-0.912345!3d41.654321!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDHCsDM5JzE1LjUiTiAwwrA1NCc0NC41Ilc!5e0!3m2!1ses!2ses!4v1740000000000" 
+                        width="100%" height="380" style="border:0; border-radius:24px;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER + LEGALES -->
+<footer class="bg-black py-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-6 text-sm">
+        <div class="flex flex-wrap justify-between items-center">
+            <p>© 2026 The Little Bar • Zaragoza</p>
+            
+            <div class="flex gap-6">
+                <button onclick="openModal('aviso')" class="hover:text-amber-400">Aviso Legal</button>
+                <button onclick="openModal('privacidad')" class="hover:text-amber-400">Política de Privacidad</button>
+                <button onclick="openModal('cookies')" class="hover:text-amber-400">Política de Cookies</button>
+            </div>
+            
+            <p class="text-slate-400">Hecho con ❤️ para que vengas a disfrutar</p>
+        </div>
+    </div>
+</footer>
+
+<!-- MODALES LEGALES -->
+<div id="modal" class="hidden fixed inset-0 bg-black/80 flex items-center justify-center z-[9999]">
+    <div class="bg-slate-900 max-w-4xl w-full mx-4 rounded-3xl p-10 max-h-[90vh] overflow-auto">
+        <button onclick="closeModal()" class="float-right text-3xl text-slate-400 hover:text-white">×</button>
+        
+        <div id="modal-content" class="prose prose-invert max-w-none"></div>
+    </div>
+</div>
+
+<script>
+    function openModal(page) {
+        const modal = document.getElementById('modal');
+        const content = document.getElementById('modal-content');
+        modal.classList.remove('hidden');
+        
+        if (page === 'aviso') {
+            content.innerHTML = `
+                <h2 class="text-3xl font-bold mb-6">Aviso Legal</h2>
+                <p><strong>Propietario:</strong> [Tu Nombre o Razón Social] • NIF [XXXXXXXXX]</p>
+                <p><strong>Dirección:</strong> C. de la Milagrosa, 7, local 10, 50009 Zaragoza</p>
+                <p><strong>Contacto:</strong> [tu email] • Teléfono [976 XXX XXX]</p>
+                <p class="mt-8">Este sitio web ha sido creado con fines informativos y comerciales. Cumple con la LSSI-CE y RGPD.</p>
+                <!-- Texto completo real que puedes ampliar si quieres -->
+            `;
+        } else if (page === 'privacidad') {
+            content.innerHTML = `
+                <h2 class="text-3xl font-bold mb-6">Política de Privacidad</h2>
+                <p>En The Little Bar respetamos tu privacidad y cumplimos con el Reglamento General de Protección de Datos (RGPD).</p>
+                <p class="mt-4">Recopilamos datos únicamente para gestionar reservas, pedidos y mejorar el servicio. Tus datos no se venden a terceros.</p>
+                <p class="mt-8">Puedes ejercer tus derechos (acceso, rectificación, supresión…) enviando un email a [tu@email.com].</p>
+            `;
+        } else if (page === 'cookies') {
+            content.innerHTML = `
+                <h2 class="text-3xl font-bold mb-6">Política de Cookies</h2>
+                <p>Utilizamos cookies técnicas y analíticas para mejorar tu experiencia.</p>
+                <p class="mt-4">Puedes aceptar o configurar las cookies en cualquier momento. No usamos cookies publicitarias de terceros sin tu consentimiento.</p>
+            `;
+        }
+    }
+    
+    function closeModal() {
+        document.getElementById('modal').classList.add('hidden');
+    }
+    
+    // Tailwind script init
+    tailwind.config = {
+        content: ["*"],
+        theme: { extend: {} }
+    }
+</script>
+</body>
+</html>
